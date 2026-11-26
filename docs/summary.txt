@@ -1,9 +1,9 @@
-Season 2026  Week 10  (regular)
-Updated 2026-11-17 21:56 UTC
+Season 2026  Week 11  (regular)
+Updated 2026-11-26 17:46 UTC
 
-Highest Score  msankey - 254.68 (vs zstrock)
-Lowest Score   MDTG - 102.64 (vs GEJones96)
-Biggest Win    msankey by 145.48 (vs zstrock)
-Closest Game   ricci12 by 12.22 (vs kjones17)
-Highest Loss   kjones17 - 194.62 (vs ricci12)
-Lowest Win     Hamnol - 176.62 (vs mhamill)
+Highest Score  CamelToeny - 187.18 (vs ricci12)
+Lowest Score   zstrock - 114.98 (vs kjones17)
+Biggest Win    MDTG by 53.74 (vs Hamnol)
+Closest Game   CamelToeny by 4.20 (vs ricci12)
+Highest Loss   ricci12 - 182.98 (vs CamelToeny)
+Lowest Win     kjones17 - 138.96 (vs zstrock)
