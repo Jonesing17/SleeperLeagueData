@@ -1,9 +1,9 @@
-Season 2026  Week 12  (regular)
-Updated 2026-12-03 18:54 UTC
+Season 2026  Week 13  (regular)
+Updated 2026-12-09 02:44 UTC
 
-Highest Score  CamelToeny - 217.98 (vs zstrock)
-Lowest Score   Hamnol - 152.36 (vs GEJones96)
-Biggest Win    CamelToeny by 56.96 (vs zstrock)
-Closest Game   GEJones96 by 2.94 (vs Hamnol)
-Highest Loss   msankey - 207.90 (vs kjones17)
-Lowest Win     GEJones96 - 155.30 (vs Hamnol)
+Highest Score  msankey - 232.36 (vs CamelToeny)
+Lowest Score   mhamill - 84.36 (vs zstrock)
+Biggest Win    zstrock by 73.04 (vs mhamill)
+Closest Game   MDTG by 0.08 (vs ricci12)   *** ALL-TIME RECORD ***
+Highest Loss   ricci12 - 164.44 (vs MDTG)
+Lowest Win     Hamnol - 138.14 (vs nlimone88)
